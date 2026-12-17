@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: wrox-panel
+    runtime: docker
+    plan: starter          # disk için ücretli plan gerekir
+    disk:
+      name: wrox-data
+      mountPath: /var/data
+      sizeGB: 1
